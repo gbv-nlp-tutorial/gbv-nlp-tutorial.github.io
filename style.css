@@ -1,9 +1,4 @@
 
-/* ==========================
-   COLOURS & GENERAL SETTINGS
-   ========================== */
-
-=
 :root {
   --plum: #321443;
   --lavender: #7136B5;
@@ -14,7 +9,6 @@
   --text: #332B38;
   --muted: #716779;
 }
-
 
 * {
   margin: 0;
@@ -36,12 +30,10 @@ body {
 }
 
 a {
-  color: var(--plum);
+  color: var(--lavender);
 }
 
-/* ==========================
-   HEADER & NAVIGATION
-   ========================== */
+/* HEADER */
 
 .site-header {
   background: var(--white);
@@ -54,7 +46,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 10;
-  border-bottom: 1px solid var(--light-lavender);
+  border-bottom: 2px solid var(--light-lavender);
 }
 
 .brand {
@@ -84,9 +76,7 @@ nav a:hover {
   color: var(--lavender);
 }
 
-/* ==========================
-   HERO
-   ========================== */
+/* HERO */
 
 .hero {
   background: var(--plum);
@@ -96,6 +86,8 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
 .eyebrow {
@@ -117,36 +109,41 @@ nav a:hover {
   line-height: 1.12;
   font-weight: 400;
   max-width: 850px;
-  margin-bottom: 24px;
+  margin: 0 auto 24px;
 }
 
 .hero-subtitle {
   color: var(--light-lavender);
   font-size: 1.25rem;
   max-width: 750px;
+  margin: 0 auto;
 }
 
 .hero-line {
   width: 75px;
   height: 3px;
-  background: var(--lavender);
-  margin: 32px 0;
+  background: var(--accent);
+  margin: 32px auto;
 }
 
 .hero-description {
   max-width: 650px;
-  color: #F0EAF2;
+  color: #FFFFFF;
   font-size: 1.05rem;
+  margin: 0 auto;
 }
 
-/* ==========================
-   GENERAL SECTIONS
-   ========================== */
+/* GENERAL SECTIONS */
 
 .section {
   padding: 85px 12%;
   max-width: 1500px;
   margin: 0 auto;
+}
+
+.section > .eyebrow,
+.section > h2 {
+  text-align: center;
 }
 
 .section h2 {
@@ -158,21 +155,22 @@ nav a:hover {
   margin-bottom: 30px;
 }
 
-.section > p:not(.eyebrow) {
-  max-width: 850px;
-  margin-bottom: 20px;
-}
-
 .section-tinted {
-  background: #EEE8F0;
+  background: var(--light-lavender);
   max-width: none;
   padding-left: max(12%, calc((100% - 1140px) / 2));
   padding-right: max(12%, calc((100% - 1140px) / 2));
 }
 
-/* ==========================
-   OBJECTIVES
-   ========================== */
+/* ABOUT */
+
+#about > p:not(.eyebrow) {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+/* OBJECTIVES */
 
 .objectives-grid {
   display: grid;
@@ -184,7 +182,8 @@ nav a:hover {
 .objective {
   background: var(--white);
   padding: 30px;
-  border-top: 3px solid var(--lavender);
+  border-top: 4px solid var(--accent);
+  text-align: center;
 }
 
 .objective span {
@@ -205,9 +204,7 @@ nav a:hover {
   font-size: 0.95rem;
 }
 
-/* ==========================
-   PROGRAMME
-   ========================== */
+/* PROGRAMME */
 
 .session {
   border-left: 2px solid var(--light-lavender);
@@ -224,7 +221,7 @@ nav a:hover {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--lavender);
+  background: var(--accent);
 }
 
 .session-time {
@@ -254,9 +251,7 @@ nav a:hover {
   font-weight: 600;
 }
 
-/* ==========================
-   ORGANISERS
-   ========================== */
+/* ORGANISERS */
 
 .organisers-grid {
   display: grid;
@@ -268,21 +263,21 @@ nav a:hover {
 .organisers-grid p {
   background: var(--white);
   padding: 20px 24px;
-  border-left: 3px solid var(--light-lavender);
+  border-left: 4px solid var(--lavender);
   font-size: 0.95rem;
+  text-align: center;
 }
 
 .organisers-grid strong {
   color: var(--plum);
 }
 
-/* ==========================
-   READING LIST
-   ========================== */
+/* READING LIST */
 
 .reading-list {
   padding-left: 24px;
   max-width: 900px;
+  margin: 0 auto;
 }
 
 .reading-list li {
@@ -297,9 +292,7 @@ nav a:hover {
   font-weight: 600;
 }
 
-/* ==========================
-   FOOTER
-   ========================== */
+/* FOOTER */
 
 footer {
   background: var(--plum);
@@ -307,11 +300,10 @@ footer {
   text-align: center;
   padding: 30px 20px;
   font-size: 0.9rem;
+  border-top: 4px solid var(--accent);
 }
 
-/* ==========================
-   RESPONSIVE DESIGN
-   ========================== */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 800px) {
   .site-header {
@@ -345,64 +337,5 @@ footer {
   .organisers-grid {
     grid-template-columns: 1fr;
   }
-
-  
-/* ==========================
-   CENTERED LAYOUT
-   ========================== */
-
-/* Hero */
-.hero {
-  align-items: center;
-  text-align: center;
 }
 
-.hero h1,
-.hero-subtitle,
-.hero-description {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.hero-line {
-  margin: 32px auto;
-}
-
-/* Section headings */
-.section > .eyebrow,
-.section > h2 {
-  text-align: center;
-}
-
-/* About section */
-#about > p:not(.eyebrow) {
-  max-width: 760px;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: center;
-}
-
-/* Objectives */
-.objective {
-  text-align: center;
-}
-
-/* Organisers */
-.organisers-grid p {
-  text-align: center;
-}
-
-/* Footer */
-footer {
-  text-align: center;
-}
-
-/* Mobile */
-@media (max-width: 800px) {
-  .hero {
-    align-items: center;
-    text-align: center;
-  }
-}
- 
-}
