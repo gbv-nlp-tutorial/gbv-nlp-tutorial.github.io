@@ -343,4 +343,64 @@ footer {
   .organisers-grid {
     grid-template-columns: 1fr;
   }
+
+  
+/* ==========================
+   CENTERED LAYOUT
+   ========================== */
+
+/* Hero */
+.hero {
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1,
+.hero-subtitle,
+.hero-description {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-line {
+  margin: 32px auto;
+}
+
+/* Section headings */
+.section > .eyebrow,
+.section > h2 {
+  text-align: center;
+}
+
+/* About section */
+#about > p:not(.eyebrow) {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* Objectives */
+.objective {
+  text-align: center;
+}
+
+/* Organisers */
+.organisers-grid p {
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+  .hero {
+    align-items: center;
+    text-align: center;
+  }
+}
+ 
 }
