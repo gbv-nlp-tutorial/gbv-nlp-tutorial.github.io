@@ -3,16 +3,18 @@
    COLOURS & GENERAL SETTINGS
    ========================== */
 
+=
 :root {
-  --plum: #3B1F4A;
-  --lavender: #9148D6;
-  --light-lavender: #E8D8FF;
-  --accent: #F08A75;
-  --background: #FCF9FF;
+  --plum: #321443;
+  --lavender: #7136B5;
+  --light-lavender: #D8BDF5;
+  --accent: #A66BE0;
+  --background: #FAF7FD;
   --white: #FFFFFF;
   --text: #332B38;
   --muted: #716779;
 }
+
 
 * {
   margin: 0;
