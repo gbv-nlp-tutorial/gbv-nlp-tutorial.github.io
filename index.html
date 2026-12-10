@@ -23,12 +23,13 @@
     @media (max-width: 800px) { .organisers-grid { grid-template-columns: repeat(2, 1fr); } }
     .organiser a { color: var(--primary); }
     .organiser { text-align: center; }
-    .organiser p { margin: 0.75rem 0 0; }
+    .organiser p { margin: 0.75rem 0 0; text-align: center; line-height: 1.5; }
     .organiser-photo { width: 120px; height: 120px; margin: 0 auto; border-radius: 50%; overflow: hidden; background: rgba(0, 0, 0, 0.08); display: flex; align-items: center; justify-content: center; }
     .organiser-photo img { width: 100%; height: 100%; object-fit: cover; }
     .organiser-photo:empty::after { content: attr(data-initials); font-size: 1.6rem; font-weight: 600; opacity: 0.45; }
 
-    .reading-list { list-style: disc; }
+    .reading-list { list-style: disc; max-width: 900px; }
+    .reading-list li { margin-bottom: 8px; font-size: 0.92rem; line-height: 1.45; text-align: left; padding-left: 4px; }
     .reading-list li::marker { color: var(--secondary); }
 
     .contact-text { text-align: center; font-size: 1.1rem; }
