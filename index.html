@@ -9,8 +9,9 @@
   <link rel="stylesheet" href="style.css">
   <style>
     .site-header nav { margin-left: auto; }
-    .hero h1 .title-lead { display: block; font-size: 0.6em; font-weight: 500; margin-bottom: 0.3em; }
-    .hero h1 .title-main { display: block; }
+    .hero h1 { font-size: clamp(2rem, 3.4vw, 3.1rem); max-width: 1000px; }
+    .hero h1 .title-lead { display: block; font-size: 0.62em; font-weight: 500; color: var(--soft); margin-bottom: 0.35em; }
+    .hero h1 .title-main { display: block; color: var(--white); }
     .hero-date { margin-top: 1.5rem; font-size: 1.1rem; font-weight: 600; letter-spacing: 0.02em; }
 
     .objectives-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
@@ -18,12 +19,20 @@
     .objective h3 { margin-top: 0; margin-bottom: 0.75rem; }
     .objective p { margin: 0; line-height: 1.55; }
 
-    .organisers-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 2rem 1.5rem; margin-top: 2rem; }
+    .organisers-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.5rem; margin-top: 2rem; }
+    @media (max-width: 800px) { .organisers-grid { grid-template-columns: repeat(2, 1fr); } }
+    .organiser a { color: var(--primary); }
     .organiser { text-align: center; }
     .organiser p { margin: 0.75rem 0 0; }
     .organiser-photo { width: 120px; height: 120px; margin: 0 auto; border-radius: 50%; overflow: hidden; background: rgba(0, 0, 0, 0.08); display: flex; align-items: center; justify-content: center; }
     .organiser-photo img { width: 100%; height: 100%; object-fit: cover; }
     .organiser-photo:empty::after { content: attr(data-initials); font-size: 1.6rem; font-weight: 600; opacity: 0.45; }
+
+    .reading-list { list-style: disc; }
+    .reading-list li::marker { color: var(--secondary); }
+
+    .contact-text { text-align: center; font-size: 1.1rem; }
+    .contact-text a { font-weight: 700; color: var(--primary); }
   </style>
 </head>
 
@@ -35,6 +44,7 @@
       <a href="#programme">Programme</a>
       <a href="#organisers">Organisers</a>
       <a href="#reading">Reading list</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -47,12 +57,11 @@
         <span class="title-main">Methods and Practices for Addressing Gender-Based Violence</span>
       </h1>
 
-      <p class="hero-date">13 March 2027 · Half day · 09:00–12:30</p>
+      <p class="hero-date">13 March 2027 · 09:00–12:30</p>
 
     </section>
 
     <section class="section" id="about">
-      <p class="eyebrow">About</p>
       <h2>Why connect language and society?</h2>
 
       <p>
@@ -77,7 +86,6 @@
     </section>
 
     <section class="section section-tinted" id="objectives">
-      <p class="eyebrow">Learning objectives</p>
       <h2>What will you learn?</h2>
 
       <div class="objectives-grid">
@@ -99,7 +107,6 @@
     </section>
 
     <section class="section" id="programme">
-      <p class="eyebrow">Programme</p>
       <h2>Program</h2>
 
       <div class="session">
@@ -125,48 +132,46 @@
     </section>
 
     <section class="section section-tinted" id="organisers">
-      <p class="eyebrow">Organisers</p>
       <h2>Organisers</h2>
       <div class="organisers-grid">
         <div class="organiser">
           <div class="organiser-photo" data-initials="CF"><!-- <img src="images/chiara-ferrando.jpg" alt="Chiara Ferrando"> --></div>
-          <p><strong>Chiara Ferrando</strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-chiara-ferrando/" target="_blank" rel="noopener">Chiara Ferrando</a></strong><br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="MM"><!-- <img src="images/marco-madeddu.jpg" alt="Marco Madeddu"> --></div>
-          <p><strong>Marco Madeddu</strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-marco-madeddu/" target="_blank" rel="noopener">Marco Madeddu</a></strong><br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="VP"><!-- <img src="images/viviana-patti.jpg" alt="Viviana Patti"> --></div>
-          <p><strong>Viviana Patti</strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-viviana-patti/" target="_blank" rel="noopener">Viviana Patti</a></strong><br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="LS"><!-- <img src="images/lucia-siciliani.jpg" alt="Lucia Siciliani"> --></div>
-          <p><strong>Lucia Siciliani</strong><br>University of Bari, Italy</p>
+          <p><strong><a href="#"><!-- TODO: add personal page URL -->Lucia Siciliani</a></strong><br>University of Bari, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="PB"><!-- <img src="images/pierpaolo-basile.jpg" alt="Pierpaolo Basile"> --></div>
-          <p><strong>Pierpaolo Basile</strong><br>University of Bari, Italy</p>
+          <p><strong><a href="https://www.uniba.it/it/docenti/pierpaolo-basile" target="_blank" rel="noopener">Pierpaolo Basile</a></strong><br>University of Bari, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="SF"><!-- <img src="images/simona-frenda.jpg" alt="Simona Frenda"> --></div>
-          <p><strong>Simona Frenda</strong><br>Heriot-Watt University, Scotland</p>
+          <p><strong><a href="https://www.hw.ac.uk/profiles/uk/school/macs/faculty/simona-frenda" target="_blank" rel="noopener">Simona Frenda</a></strong><br>Heriot-Watt University, Scotland</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="EG"><!-- <img src="images/estrella-gualda.jpg" alt="Estrella Gualda"> --></div>
-          <p><strong>Estrella Gualda</strong><br>University of Huelva, Spain</p>
+          <p><strong><a href="https://produccioncientifica.uhu.es/investigadores/211745/colaboracion" target="_blank" rel="noopener">Estrella Gualda</a></strong><br>University of Huelva, Spain</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="PR"><!-- <img src="images/paolo-rosso.jpg" alt="Paolo Rosso"> --></div>
-          <p><strong>Paolo Rosso</strong><br>Universitat Politècnica de València, Spain</p>
+          <p><strong><a href="https://personales.upv.es/prosso/" target="_blank" rel="noopener">Paolo Rosso</a></strong><br>Universitat Politècnica de València, Spain</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="reading">
-      <p class="eyebrow">Further reading</p>
       <h2>Reading list</h2>
-      <ol class="reading-list">
+      <ul class="reading-list">
         <li>
           European Commission. <em>What is gender-based violence?</em>
           <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/gender-equality/gender-based-violence/what-gender-based-violence_it" target="_blank" rel="noopener">Read online</a>
@@ -175,7 +180,15 @@
         <li>Schmid, U. K., Greipl, S., &amp; Rieger, D. (2026). <em>Subtle cues, major shifts: Eye-tracking insights on how fear and humor legitimize hostility on social media.</em></li>
         <li>Wilson, M., Howcroft, D. M., Konstas, I., et al. (2025). <em>Participatory design for positive impact: Behind the scenes of three NLP projects.</em></li>
         <li>Dinkar, T., Jiang, A., Frenda, S., et al. (2026). <em>Can NLP Tackle Hate Speech in the Real World? Stakeholder-Informed Feedback and Survey on Counterspeech.</em></li>
-      </ol>
+      </ul>
+    </section>
+
+    <section class="section section-tinted" id="contact">
+      <h2>Contact</h2>
+      <p class="contact-text">
+        For any questions about the tutorial, please write to
+        <a href="mailto:EMAIL@EXAMPLE.COM">EMAIL@EXAMPLE.COM</a>
+      </p>
     </section>
   </main>
 
