@@ -32,8 +32,14 @@
     .reading-list li { margin-bottom: 8px; font-size: 0.92rem; line-height: 1.45; text-align: justify; padding-left: 4px; }
     .reading-list li::marker { color: var(--secondary); }
 
-    .eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.participation-text, .materials-text { max-width: 900px; font-size: 1.05rem; line-height: 1.6; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 0.5rem; }
+.hero .button.button-outline { background: transparent; color: var(--white); border: 2px solid var(--soft); padding: 10px 24px; }
+.hero .button.button-outline:hover { background: var(--soft); color: var(--primary); }
+.eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+main > .section { border-top: 1px solid var(--border); }
+.participation-text { max-width: 900px; font-size: 1.05rem; line-height: 1.6; }
+.materials-text { text-align: center; font-size: 1.05rem; margin-bottom: 2.5rem; }
+.materials-sub { margin-top: 0; padding-top: 1.5rem; border-top: 1px solid rgba(135, 63, 50, 0.2); }
 
 .contact-text { text-align: center; font-size: 1.1rem; }
     .contact-text a { font-weight: 700; color: var(--primary); }
@@ -49,7 +55,6 @@
       <a href="#participation">Participation</a>
 <a href="#organisers">Organizers</a>
       <a href="#materials">Materials</a>
-<a href="#reading">Reading list</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -65,13 +70,18 @@
 
       <p class="hero-date">13 March 2027 · 09:00–12:30 · Athens, Greece </p>
 
+      <div class="hero-actions">
+        <a class="button" href="#"><!-- TODO: add Google Group URL -->Join the Google Group</a>
+        <a class="button button-outline" href="#programme">See the program</a>
+      </div>
+
     </section>
 
     <section class="section" id="about">
       <h2>What is the tutorial about?</h2>
 
       <p>
-      Gender-Based Violence (GBV) is deeply intertwined with language. Linguistic practices can reproduce gender stereotypes, normalize discriminatory representations, legitimize violence, and contribute to the marginalization of individuals and communities. While NLP research has increasingly addressed related phenomena such as misogyny, sexism, and gender bias, GBV as a broad and complex social phenomenon remains relatively underexplored, and the social, cultural, and contextual factors that shape it are often overlooked. Moreover, interdisciplinary perspectives, expert knowledge, and stakeholder involvement are still rarely integrated into NLP research.
+      Gender-Based Violence (GBV) is deeply intertwined with language. Linguistic practices can reproduce gender stereotypes, normalize discriminatory representations, legitimize violence, and contribute to the marginalization of individuals and communities. While NLP research has increasingly addressed related phenomena such as misogyny, sexism, and gender bias, GBV as a broad and complex social phenomenon remains relatively underexplored, and the social, cultural, and contextual factors that shape it are often overlooked. Moreover, interdisciplinary perspectives, expert knowledge, and stakeholder involvement are still rarely integrated into computational work.
       </p>
 
       <p>
@@ -79,7 +89,7 @@
       </p>
 
       <p>
-      The tutorial aims to show that AI and NLP technologies are not only technically effective, but can also be socially grounded, ethically responsible, and responsive to the needs of diverse communities. 
+      The tutorial aims to show that AI and NLP technologies can be not only technically effective, but also socially grounded, ethically responsible, and responsive to the needs of diverse communities.
       </p>
     </section>
 
@@ -123,7 +133,7 @@
 
       <div class="session">
         <p class="session-time">Session 3</p>
-        <h3>Learning from case studies.</h3>
+        <h3>Learning from case studies</h3>
         <p>Two examples exploring immersive storytelling and the analysis of sexism in multimodal data through human-centered and interdisciplinary approaches.</p>
         <p class="session-leads">Lucia Siciliani · Pierpaolo Basile · Paolo Rosso</p>
       </div>
@@ -141,35 +151,35 @@
       <div class="organisers-grid">
         <div class="organiser">
           <div class="organiser-photo" data-initials="CF"><img src="chiara-ferrando.jpg" alt="Chiara Ferrando"></div>
-          <p><strong><a href="https://ccc.di.unito.it/people-chiara-ferrando/" target="_blank" rel="noopener">Chiara Ferrando</a></strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-chiara-ferrando/" target="_blank" rel="noopener">Chiara Ferrando</a></strong><br>Department of Computer Science<br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="MM"><img src="marco-madeddu.jpg" alt="Marco Madeddu"></div>
-          <p><strong><a href="https://ccc.di.unito.it/people-marco-madeddu/" target="_blank" rel="noopener">Marco Madeddu</a></strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-marco-madeddu/" target="_blank" rel="noopener">Marco Madeddu</a></strong><br>Department of Computer Science<br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="VP"><img src="viviana-patti.jpg" alt="Viviana Patti"></div>
-          <p><strong><a href="https://ccc.di.unito.it/people-viviana-patti/" target="_blank" rel="noopener">Viviana Patti</a></strong><br>University of Turin, Italy</p>
+          <p><strong><a href="https://ccc.di.unito.it/people-viviana-patti/" target="_blank" rel="noopener">Viviana Patti</a></strong><br>Department of Computer Science<br>University of Turin, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="LS"><img src="lucia-siciliani.jpg" alt="Lucia Siciliani"></div>
-          <p><strong><a href="#"><!-- TODO: add personal page URL -->Lucia Siciliani</a></strong><br>University of Bari, Italy</p>
+          <p><strong><a href="https://scholar.google.com/citations?user=PQYWQb0AAAAJ&amp;hl=it" target="_blank" rel="noopener">Lucia Siciliani</a></strong><br>Department of Computer Science<br>University of Bari, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="PB"><img src="pierpaolo-basile.jpg" alt="Pierpaolo Basile"></div>
-          <p><strong><a href="https://www.uniba.it/it/docenti/pierpaolo-basile" target="_blank" rel="noopener">Pierpaolo Basile</a></strong><br>University of Bari, Italy</p>
+          <p><strong><a href="https://www.uniba.it/it/docenti/pierpaolo-basile" target="_blank" rel="noopener">Pierpaolo Basile</a></strong><br>Department of Computer Science<br>University of Bari, Italy</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="SF"><img src="simona-frenda.jpg" alt="Simona Frenda"></div>
-          <p><strong><a href="https://www.hw.ac.uk/profiles/uk/school/macs/faculty/simona-frenda" target="_blank" rel="noopener">Simona Frenda</a></strong><br>Heriot-Watt University, UK</p>
+          <p><strong><a href="https://www.hw.ac.uk/profiles/uk/school/macs/faculty/simona-frenda" target="_blank" rel="noopener">Simona Frenda</a></strong><br>Heriot-Watt University<br>Edinburgh, Scotland</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="EG"><img src="estrella-gualda.jpg" alt="Estrella Gualda"></div>
-          <p><strong><a href="https://produccioncientifica.uhu.es/investigadores/211745/colaboracion" target="_blank" rel="noopener">Estrella Gualda</a></strong><br>University of Huelva, Spain</p>
+          <p><strong><a href="https://produccioncientifica.uhu.es/investigadores/211745/colaboracion" target="_blank" rel="noopener">Estrella Gualda</a></strong><br>Department of Sociología y Trabajo Social<br>University of Huelva, Spain</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="PR"><img src="paolo-rosso.jpg" alt="Paolo Rosso"></div>
-          <p><strong><a href="https://personales.upv.es/prosso/" target="_blank" rel="noopener">Paolo Rosso</a></strong><br>Universitat Politècnica de València, Spain</p>
+          <p><strong><a href="https://personales.upv.es/prosso/" target="_blank" rel="noopener">Paolo Rosso</a></strong><br>Departamento de Sistemas Informáticos y Computación<br>Universitat Politècnica de València, Spain</p>
         </div>
       </div>
     </section>
@@ -177,10 +187,8 @@
     <section class="section section-tinted" id="materials">
       <h2>Materials</h2>
       <p class="materials-text">Slides and resources will be available here before the tutorial.</p>
-    </section>
 
-    <section class="section" id="reading">
-      <h2>Reading list</h2>
+      <h3 class="materials-sub">Reading list</h3>
       <ul class="reading-list">
         <li>
           European Commission. <a href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/gender-equality/gender-based-violence/what-gender-based-violence_en" target="_blank" rel="noopener"><em>What is gender-based violence?</em></a>
@@ -198,7 +206,7 @@
       </ul>
     </section>
 
-    <section class="section section-tinted" id="contact">
+    <section class="section" id="contact">
       <h2>Contact</h2>
       <p class="contact-text">
         For any questions about the tutorial, please write to
