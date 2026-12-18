@@ -32,7 +32,10 @@
     .reading-list li { margin-bottom: 8px; font-size: 0.92rem; line-height: 1.45; text-align: justify; padding-left: 4px; }
     .reading-list li::marker { color: var(--secondary); }
 
-    .contact-text { text-align: center; font-size: 1.1rem; }
+    .eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.participation-text, .materials-text { max-width: 900px; font-size: 1.05rem; line-height: 1.6; }
+
+.contact-text { text-align: center; font-size: 1.1rem; }
     .contact-text a { font-weight: 700; color: var(--primary); }
   </style>
 </head>
@@ -42,23 +45,25 @@
     <nav>
       <a href="#about">About</a>
       <a href="#objectives">Objectives</a>
-      <a href="#programme">Programme</a>
-      <a href="#organisers">Organisers</a>
-      <a href="#reading">Reading list</a>
+      <a href="#programme">Program</a>
+      <a href="#participation">Participation</a>
+<a href="#organisers">Organizers</a>
+      <a href="#materials">Materials</a>
+<a href="#reading">Reading list</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <p class="eyebrow">EACL 2027 · Tutorial</p>
+      <p class="eyebrow"><a href="https://2027.eacl.org/" target="_blank" rel="noopener">EACL 2027</a> · Tutorial</p>
 
       <h1>
         <span class="title-lead">Connecting Language and Society in NLP:</span>
         <span class="title-main">Methods and Practices for Addressing Gender-Based Violence</span>
       </h1>
 
-      <p class="hero-date">13 March 2027 · 09:00–12:30</p>
+      <p class="hero-date">13 March 2027 · 09:00–12:30 · Athens, Greece </p>
 
     </section>
 
@@ -74,7 +79,7 @@
       </p>
 
       <p>
-      By bringing different perspectives into NLP research, the tutorial aims to show that AI and NLP technologies are not only technically effective, but can also be socially grounded, ethically responsible, and responsive to the needs of diverse communities. 
+      The tutorial aims to show that AI and NLP technologies are not only technically effective, but can also be socially grounded, ethically responsible, and responsive to the needs of diverse communities. 
       </p>
     </section>
 
@@ -94,7 +99,7 @@
 
         <article class="objective">
           <h3>Learn from empirical case studies</h3>
-          <p>Example of applications while discussing challenges and future directions, with a focus on prevention, intervention, and education.</p>
+          <p>See the approaches applied in practice and discuss challenges and future directions, with a focus on prevention, intervention, and education.</p>
         </article>
       </div>
     </section>
@@ -104,7 +109,7 @@
 
       <div class="session">
         <p class="session-time">Session 1</p>
-        <h3>Understanding Gender-Based Violence through the lens of society;</h3>
+        <h3>Understanding Gender-Based Violence through the lens of society</h3>
         <p>Definitions and theoretical perspectives, social and cultural contexts, and an overview of NLP research, datasets and applications.</p>
         <p class="session-leads">Chiara Ferrando · Marco Madeddu · Viviana Patti</p>
       </div>
@@ -119,13 +124,20 @@
       <div class="session">
         <p class="session-time">Session 3</p>
         <h3>Learning from case studies.</h3>
-        <p>Two examples exploring immersive storytelling and the analysis of sexism in multimodal data through human-centred and interdisciplinary approaches.</p>
+        <p>Two examples exploring immersive storytelling and the analysis of sexism in multimodal data through human-centered and interdisciplinary approaches.</p>
         <p class="session-leads">Lucia Siciliani · Pierpaolo Basile · Paolo Rosso</p>
       </div>
     </section>
 
-    <section class="section section-tinted" id="organisers">
-      <h2>Organisers</h2>
+    <section class="section section-tinted" id="participation">
+      <h2>Participation</h2>
+      <p class="participation-text">
+        The tutorial is open to everyone, and no technical background is required. Whether you come from the social sciences, linguistics or NLP, your perspective is welcome. We especially encourage researchers and practitioners from different disciplines to join the discussion.
+      </p>
+    </section>
+
+    <section class="section" id="organisers">
+      <h2>Organizers</h2>
       <div class="organisers-grid">
         <div class="organiser">
           <div class="organiser-photo" data-initials="CF"><img src="chiara-ferrando.jpg" alt="Chiara Ferrando"></div>
@@ -149,7 +161,7 @@
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="SF"><img src="simona-frenda.jpg" alt="Simona Frenda"></div>
-          <p><strong><a href="https://www.hw.ac.uk/profiles/uk/school/macs/faculty/simona-frenda" target="_blank" rel="noopener">Simona Frenda</a></strong><br>Heriot-Watt University, Scotland</p>
+          <p><strong><a href="https://www.hw.ac.uk/profiles/uk/school/macs/faculty/simona-frenda" target="_blank" rel="noopener">Simona Frenda</a></strong><br>Heriot-Watt University, UK</p>
         </div>
         <div class="organiser">
           <div class="organiser-photo" data-initials="EG"><img src="estrella-gualda.jpg" alt="Estrella Gualda"></div>
@@ -160,6 +172,11 @@
           <p><strong><a href="https://personales.upv.es/prosso/" target="_blank" rel="noopener">Paolo Rosso</a></strong><br>Universitat Politècnica de València, Spain</p>
         </div>
       </div>
+    </section>
+
+    <section class="section section-tinted" id="materials">
+      <h2>Materials</h2>
+      <p class="materials-text">Slides and resources will be available here before the tutorial.</p>
     </section>
 
     <section class="section" id="reading">
@@ -191,7 +208,7 @@
   </main>
 
   <footer>
-    <p>Connecting Language and Society in NLP · EACL 2027</p>
+    <p>Connecting Language and Society in NLP · <a href="https://2027.eacl.org/" target="_blank" rel="noopener">EACL 2027</a></p>
   </footer>
 
 </body>
